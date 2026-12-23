@@ -249,8 +249,17 @@ footer.site .blurb{color:var(--mut);font-size:14.5px;max-width:34ch}
 
 /* ============ Vellora Payments additions ============ */
 /* halo logo lockup */
-.brand .logo{height:30px}
-header.site.scrolled .brand .logo{height:27px}
+.brand .logo{height:48px}
+header.site.scrolled .brand .logo{height:42px}
+
+/* hero sized down (support page, not full-screen splash) */
+.hero{min-height:70svh}
+.hero .h1{font-size:clamp(30px,4.2vw,50px)}
+.hero .inner{padding-top:100px}
+
+/* centered support-page column + down cue */
+.col{max-width:860px;margin:0 auto}
+.downcue{font-family:var(--mono);font-size:24px;line-height:1;color:var(--accent);margin:26px 0 20px;animation:bob 2.4s ease-in-out infinite}
 
 /* minimal footer (Andomark-style) */
 footer.site.minimal{background:var(--bg2);border-top:1px solid var(--line2);padding:26px 0}
