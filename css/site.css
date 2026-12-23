@@ -248,10 +248,10 @@ footer.site .blurb{color:var(--mut);font-size:14.5px;max-width:34ch}
 .legal .note{margin-top:46px;padding:20px 24px;border:1px solid var(--line2);background:var(--bg2);color:var(--faint);font-size:14px;line-height:1.65}
 
 /* ============ Vellora Payments additions ============ */
-/* wider halo logo lockup */
-.brand .logo{height:40px}
-header.site.scrolled .brand .logo{height:36px}
-footer.site .logo{height:54px}
+/* logo lockup (matches holdings proportions) */
+.brand .logo{height:34px}
+header.site.scrolled .brand .logo{height:30px}
+footer.site .logo{height:46px}
 
 /* payment-source buttons */
 .sources{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line2);border:1px solid var(--line2);margin-top:8px}
